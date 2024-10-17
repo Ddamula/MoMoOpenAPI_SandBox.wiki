@@ -3,6 +3,26 @@
 ## Overview
 This repository contains a Jupyter notebook (`SandBox NoteBook.ipynb`) for exploring and interacting with the MoMo Open API in a sandbox environment.<br> The notebook is designed to help developers understand and test the MoMo APIs Financial capabilities.
 
+## MoMo Open APIs capabilities 
+<br> <b>Updating the Notebook will be continuous
+1. Authorization
+1. Get Paid
+<br>1.1 Refund
+<br>1.2 Notification
+2.  Pay
+3. Account Validation
+<br> 3.1 KYC Basic
+<br> 3.2 KYC with Consent 
+4. Distribute
+<br> 4.1 Cash In
+<br> 4.2 Cash Out
+5. Invoice
+6. Pre Approval
+7. Remittance
+8. Account Balance
+
+
+
 ## Contents
 
 ### SandBox NoteBook.ipynb
@@ -63,7 +83,7 @@ To contribute to this project:
 ## Support
 
 For issues related to this repository, please open an issue on GitHub.
-For API-related questions, refer to the [MTN MoMo Developer Support](https://momodeveloper.mtn.com/support).
+For API-related questions, refer to the [MTN MoMo Developer Community Support] (https://momodevelopercommunity.mtn.com/).
 
 ## License
 
@@ -71,4 +91,4 @@ Please refer to the LICENSE file in the repository for licensing information.
 
 ---
 
-This wiki is a living document and may be updated as the project evolves.
+This document and may be updated as I add other Business Cases.
