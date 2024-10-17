@@ -1,4 +1,5 @@
-![](<img src="https://content.pstmn.io/0278b4e1-b896-429b-bc5a-a3533d62b4ba/X09BQjkxMDkucG5n">)
+<img src="https://content.pstmn.io/0278b4e1-b896-429b-bc5a-a3533d62b4ba/X09BQjkxMDkucG5n">
+
 #  MoMoOpenAPI_SandBox
 
 ## Overview
