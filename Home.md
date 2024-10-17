@@ -5,6 +5,7 @@ Table of Contents
 3. ## #api-endpoints
 4. ## #token-management
 5. ## #debit-requests
+6. ## #debit-requests
 6. ## #error-handling
 7. ## #best-practices
 8. ## #troubleshooting
