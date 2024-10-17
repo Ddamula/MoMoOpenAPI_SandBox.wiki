@@ -1,12 +1,12 @@
-# MoMoOpenAPI_SandBox Wiki
+#  MoMoOpenAPI_SandBox
 
 ## Overview
-This repository contains a Jupyter notebook (`SandBox NoteBook.ipynb`) for exploring and interacting with the MTN Mobile Money (MoMo) Open API in a sandbox environment. The notebook is designed to help developers understand and test the MoMo API for various financial operations.
+This repository contains a Jupyter notebook (`SandBox NoteBook.ipynb`) for exploring and interacting with the MoMo Open API in a sandbox environment.<br> The notebook is designed to help developers understand and test the MoMo APIs Financial capabilities.
 
 ## Contents
 
 ### SandBox NoteBook.ipynb
-This Jupyter notebook is the main component of the repository. It likely includes:
+This Jupyter notebook is the main component of the repository. It includes:
 
 1. **API Authentication**: Steps to authenticate with the MoMo API sandbox.
 2. **API Interactions**: Examples of how to make requests to different API endpoints.
