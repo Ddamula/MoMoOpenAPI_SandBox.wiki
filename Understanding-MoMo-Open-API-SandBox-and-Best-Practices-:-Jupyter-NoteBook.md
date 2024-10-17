@@ -8,21 +8,20 @@ This repository contains a Jupyter notebook (`SandBox NoteBook.ipynb`) for explo
 ## MoMo Open APIs capabilities 
 <br> <b>Updating the Notebook will be continuous
 1. Authorization
-1. Get Paid
-<br>1.1 Refund
-<br>1.2 Notification
-2.  Pay
-3. Account Validation
-<br> 3.1 KYC Basic
-<br> 3.2 KYC with Consent 
-4. Distribute
-<br> 4.1 Cash In
-<br> 4.2 Cash Out
-5. Invoice
-6. Pre Approval
-7. Remittance
-8. Account Balance
-
+2. Get Paid
+<br>2.1 Refund
+<br>2.2 Notification
+3. Pay
+4. Account Validation
+<br>4.1 KYC Basic
+<br>4.2 KYC with Consent 
+5. Distribute
+<br>5.1 Cash In
+<br>5.2 Cash Out
+6. Invoice
+7. Pre Approval
+8. Remittance
+9. Account Balance
 
 
 ## Contents
